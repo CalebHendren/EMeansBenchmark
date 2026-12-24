@@ -1,0 +1,6 @@
+# scimap env: scimap 2.4.1 on numpy 2.x. Torch comes from the CUDA index in setup.sh.
+numpy>=2.5.3
+scimap==2.4.1
+faiss-cpu==1.16.1
+pytest
+pyarrow

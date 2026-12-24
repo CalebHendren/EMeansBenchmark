@@ -1,0 +1,49 @@
+method,cluster,cells,main_type,share,second_type,second_share
+K-Means,0,2900,T cell lineage,0.5731,B cell lineage,0.3393
+K-Means,1,7035,AT2,0.9893,Secretory,0.0061
+K-Means,2,8022,Secretory,0.9916,Multiciliated lineage,0.0046
+K-Means,3,5017,Macrophages,0.9984,AT2,0.0006
+K-Means,4,3975,EC capillary,0.8795,EC arterial,0.087
+K-Means,5,3413,Basal,0.7975,Secretory,0.1506
+K-Means,6,4139,Macrophages,0.5001,Dendritic cells,0.3221
+K-Means,7,4509,Basal,0.9732,Secretory,0.016
+K-Means,8,4460,Macrophages,0.9749,Monocytes,0.0209
+K-Means,9,4290,EC venous,0.4774,EC arterial,0.2198
+K-Means,10,7001,Multiciliated lineage,0.9761,Secretory,0.022
+K-Means,11,2554,AT1,0.5395,Secretory,0.2612
+K-Means,12,5365,T cell lineage,0.9829,Innate lymphoid cell NK,0.0091
+K-Means,13,3118,Macrophages,0.9692,Monocytes,0.0154
+K-Means,14,1080,Mast cells,0.9981,T cell lineage,0.0019
+K-Means,15,3369,AT2,0.9843,Secretory,0.0089
+K-Means,16,3035,Fibroblasts,0.9516,Myofibroblasts,0.025
+K-Means,17,4614,Innate lymphoid cell NK,0.6081,T cell lineage,0.3847
+K-Means,18,1300,Fibroblasts,0.4285,SM activated stress response,0.0846
+K-Means,19,2934,Secretory,0.7072,Submucosal Secretory,0.2563
+K-Means,20,3531,Secretory,0.5001,Basal,0.495
+K-Means,21,3688,Macrophages,0.9976,Monocytes,0.0016
+K-Means,22,4833,Monocytes,0.7598,Macrophages,0.1891
+K-Means,23,5818,Basal,0.9397,Secretory,0.0559
+E-Means,0,4413,Macrophages,0.9753,Monocytes,0.0204
+E-Means,1,4284,EC venous,0.4776,EC arterial,0.2194
+E-Means,2,4567,Secretory,0.9904,Multiciliated lineage,0.007
+E-Means,3,3408,Basal,0.7969,Secretory,0.1511
+E-Means,4,2934,Secretory,0.7072,Submucosal Secretory,0.2563
+E-Means,5,2903,T cell lineage,0.5615,B cell lineage,0.3393
+E-Means,6,4620,Innate lymphoid cell NK,0.6074,T cell lineage,0.3855
+E-Means,7,2554,AT1,0.5395,Secretory,0.2612
+E-Means,8,5825,Basal,0.9399,Secretory,0.0556
+E-Means,9,1080,Mast cells,0.9981,T cell lineage,0.0019
+E-Means,10,3982,EC capillary,0.8785,EC arterial,0.0876
+E-Means,11,3366,AT2,0.9843,Secretory,0.0089
+E-Means,12,3419,Basal,0.5209,Secretory,0.4741
+E-Means,13,3655,Secretory,0.9891,Basal,0.0055
+E-Means,14,3877,Multiciliated lineage,0.9987,Fibroblasts,0.0005
+E-Means,15,6940,Macrophages,0.9939,Monocytes,0.0016
+E-Means,16,3085,Multiciliated lineage,0.9579,Secretory,0.0389
+E-Means,17,5400,Monocytes,0.6946,Macrophages,0.2033
+E-Means,18,3544,Macrophages,0.9975,Monocytes,0.0017
+E-Means,19,5391,T cell lineage,0.9829,Innate lymphoid cell NK,0.0091
+E-Means,20,4922,Macrophages,0.6512,Dendritic cells,0.2052
+E-Means,21,4458,Basal,0.9742,Secretory,0.0148
+E-Means,22,7038,AT2,0.9893,Secretory,0.0061
+E-Means,23,4335,Fibroblasts,0.7947,Myofibroblasts,0.0304
