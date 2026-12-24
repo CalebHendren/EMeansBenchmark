@@ -1,0 +1,10 @@
+data/
+results/raw/
+.venv*/
+__pycache__/
+*.egg-info/
+.idea/
+.pytest_cache/
+.superpowers/
+docs/superpowers/
+main.py
