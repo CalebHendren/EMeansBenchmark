@@ -1,0 +1,49 @@
+method,cluster,cells,main_type,share,second_type,second_share
+K-Means,0,3009,CD8 T cells,0.8491,CD4 T cells,0.1412
+K-Means,1,2430,CD8 T cells,0.735,CD4 T cells,0.1663
+K-Means,2,2904,CD8 T cells,0.8753,NK cells,0.0895
+K-Means,3,4533,NK cells,0.9993,CD8 T cells,0.0007
+K-Means,4,3414,CD4 T cells,0.8272,CD8 T cells,0.1588
+K-Means,5,3469,CD4 T cells,0.8475,CD8 T cells,0.1387
+K-Means,6,1853,CD4 T cells,0.7388,CD8 T cells,0.1349
+K-Means,7,2937,B cells,0.9513,Plasma cells,0.0364
+K-Means,8,2958,CD4 T cells,0.8012,CD8 T cells,0.1748
+K-Means,9,3289,CD4 T cells,0.6695,CD8 T cells,0.2837
+K-Means,10,3100,CD4 T cells,0.6919,CD8 T cells,0.2835
+K-Means,11,3093,CD4 T cells,0.6861,CD8 T cells,0.3033
+K-Means,12,3748,CD8 T cells,0.6854,CD4 T cells,0.3015
+K-Means,13,1747,CD8 T cells,0.5787,NK cells,0.4156
+K-Means,14,3131,B cells,0.4663,Plasma cells,0.436
+K-Means,15,3159,NK cells,0.9915,CD8 T cells,0.0082
+K-Means,16,2691,CD4 T cells,0.7555,CD8 T cells,0.2349
+K-Means,17,2720,CD8 T cells,0.7107,NK cells,0.2886
+K-Means,18,2464,CD8 T cells,0.7281,NK cells,0.2577
+K-Means,19,4430,CD8 T cells,0.8142,CD4 T cells,0.1788
+K-Means,20,3487,NK cells,0.9381,CD8 T cells,0.0617
+K-Means,21,3121,NK cells,0.9721,CD8 T cells,0.0269
+K-Means,22,3574,CD8 T cells,0.9091,CD4 T cells,0.0576
+K-Means,23,2860,CD8 T cells,0.8266,NK cells,0.1031
+E-Means,0,2580,CD4 T cells,0.7109,CD8 T cells,0.2729
+E-Means,1,2551,CD8 T cells,0.7456,NK cells,0.2376
+E-Means,2,3060,B cells,0.483,Plasma cells,0.4327
+E-Means,3,4646,NK cells,0.9994,CD8 T cells,0.0006
+E-Means,4,2816,CD4 T cells,0.8867,CD8 T cells,0.0906
+E-Means,5,2984,CD8 T cells,0.807,NK cells,0.1367
+E-Means,6,2006,CD4 T cells,0.7552,CD8 T cells,0.1555
+E-Means,7,3060,CD4 T cells,0.6719,CD8 T cells,0.2732
+E-Means,8,3100,CD8 T cells,0.8555,CD4 T cells,0.1348
+E-Means,9,3731,CD4 T cells,0.6049,CD8 T cells,0.3734
+E-Means,10,3692,CD8 T cells,0.9139,CD4 T cells,0.059
+E-Means,11,2837,CD8 T cells,0.7409,NK cells,0.258
+E-Means,12,4487,CD4 T cells,0.6958,CD8 T cells,0.2895
+E-Means,13,1451,CD4 T cells,0.6995,CD8 T cells,0.2309
+E-Means,14,4939,CD8 T cells,0.84,CD4 T cells,0.1531
+E-Means,15,3171,NK cells,0.9905,CD8 T cells,0.0088
+E-Means,16,2978,CD4 T cells,0.724,CD8 T cells,0.2663
+E-Means,17,2910,B cells,0.9519,Plasma cells,0.0347
+E-Means,18,1669,CD8 T cells,0.5614,NK cells,0.435
+E-Means,19,3037,CD4 T cells,0.7794,CD8 T cells,0.2065
+E-Means,20,3419,NK cells,0.9441,CD8 T cells,0.0556
+E-Means,21,2960,CD8 T cells,0.8693,NK cells,0.0899
+E-Means,22,3119,NK cells,0.9651,CD8 T cells,0.034
+E-Means,23,2918,CD8 T cells,0.671,CD4 T cells,0.2632

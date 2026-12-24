@@ -1,0 +1,104 @@
+{
+  "pipeline": "hlca_sc3s",
+  "source_url": "https://datasets.cellxgene.cziscience.com/688185ad-11c2-4172-a53a-f4f1f4076860.h5ad",
+  "raw_bytes": 5873612847,
+  "n_cells_full": 584944,
+  "n_cells": 584944,
+  "subsampled": false,
+  "fallback_reason": null,
+  "subsample": null,
+  "n_genes_raw": 27402,
+  "n_nonzeros_raw": 1138668948,
+  "n_genes_after_filter": 27375,
+  "n_hvg": 1972,
+  "n_pcs": 50,
+  "matrix_read": "raw/X (counts, CSR float32); normalized X never loaded",
+  "sc3s_readme_workflow": [
+    "sc.pp.filter_genes(adata, min_cells=10)",
+    "sc.pp.log1p(adata)",
+    "sc.tl.pca(adata, svd_solver='arpack')"
+  ],
+  "steps_and_params": [
+    {
+      "step": "filter_genes",
+      "params": {
+        "min_cells": 10
+      },
+      "source": "SC3s README",
+      "note": "cell counts per gene via bincount; removed genes zeroed in place (equivalent, avoids a matrix copy)"
+    },
+    {
+      "step": "normalize_total",
+      "params": {
+        "target_sum": 10000.0
+      },
+      "source": "Scanpy pbmc3k tutorial linked from SC3s README",
+      "note": "README minimal workflow has no normalization; raw counts would make PCA depth-driven"
+    },
+    {
+      "step": "log1p",
+      "params": {},
+      "source": "SC3s README"
+    },
+    {
+      "step": "highly_variable_genes",
+      "params": {
+        "scanpy defaults": "flavor='seurat', min_mean=0.0125, max_mean=3, min_disp=0.5, n_top_genes=None"
+      },
+      "source": "Scanpy pbmc3k tutorial; SC3s docs do not specify",
+      "note": "scanpy's own function, fed gene mean/variance of expm1(X) streamed in row blocks (avoids two full matrix copies)"
+    },
+    {
+      "step": "subset to HVGs",
+      "params": {}
+    },
+    {
+      "step": "pca",
+      "params": {
+        "svd_solver": "arpack",
+        "n_comps": "scanpy default (50)",
+        "zero_center": true
+      },
+      "source": "SC3s README (svd_solver); n_comps scanpy default; no scale step (README has none)"
+    }
+  ],
+  "obs_columns_kept": [
+    "ann_level_1",
+    "ann_level_2",
+    "ann_level_3",
+    "ann_level_4",
+    "ann_level_5",
+    "ann_finest_level",
+    "donor_id",
+    "dataset",
+    "study",
+    "sample",
+    "tissue",
+    "disease",
+    "sex",
+    "assay"
+  ],
+  "k_excludes": [
+    "",
+    "NaN",
+    "None",
+    "Unknown",
+    "nan"
+  ],
+  "steps_seconds": {
+    "read_obs_var": 0.6402573340001254,
+    "read_raw_x": 26.540688236998903,
+    "filter_genes": 9.565375703999962,
+    "normalize_total": 11.20115186700059,
+    "log1p": 3.3783462309984316,
+    "highly_variable_genes": 19.440050589999373,
+    "subset_hvg": 5.715190037000866,
+    "pca": 12.476973771001212
+  },
+  "total_seconds": 90.94296078099978,
+  "process_peak_rss_mb": 17838.546875,
+  "prep_step_peak_rss_mb": 17834.54296875,
+  "rlimit_as_gib": 22,
+  "k_level2": 11,
+  "k_level3": 24
+}

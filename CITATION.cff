@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+type: software
+title: EMeansBenchmark
+abstract: >-
+  Benchmark of E-Means (faiss) against scikit-learn K-Means inside the SC3s
+  single-cell clustering pipeline, on 584,944 cells from the Human Lung Cell
+  Atlas.
+authors:
+  - family-names: Hendren
+    given-names: Caleb
+    affiliation: Chattanooga State Community College
+version: 0.1.0
+repository-code: "https://github.com/CalebHendren/EMeansBenchmark"
+license: MIT
+keywords:
+  - k-means
+  - e-means
+  - clustering
+  - single-cell
+  - benchmark
+  - bioinformatics
+references:
+  - type: article
+    title: "e-means: outperforming k-means (in one-tenth the epochs)"
+    authors:
+      - {family-names: Bessa, given-names: Swann}
+      - {family-names: Mazaré, given-names: Pierre-Emmanuel}
+      - {family-names: Szilvasy, given-names: Gergely}
+      - {family-names: Cabannes, given-names: Loic}
+      - {family-names: Touvron, given-names: Hugo}
+      - {family-names: Picard, given-names: David}
+      - {family-names: Douze, given-names: Matthijs}
+      - {family-names: Jégou, given-names: Hervé}
+    year: 2026
+    url: "https://arxiv.org/abs/2611.09501"
+  - type: article
+    title: "SC3s: efficient scaling of single cell consensus clustering to millions of cells"
+    authors:
+      - {family-names: Quah, given-names: Fu Xiang}
+      - {family-names: Hemberg, given-names: Martin}
+    journal: BMC Bioinformatics
+    volume: 23
+    issue: 1
+    start: 536
+    year: 2022
+    doi: 10.1186/s12859-022-05085-z
+  - type: article
+    title: "An integrated cell atlas of the lung in health and disease"
+    authors:
+      - {family-names: Sikkema, given-names: Lisa}
+      - {name: "others"}
+    journal: Nature Medicine
+    volume: 29
+    issue: 6
+    start: 1563
+    end: 1577
+    year: 2023
+    doi: 10.1038/s41591-023-02327-2
